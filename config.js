@@ -1,9 +1,9 @@
-/ KONFIGURASI WHITE-LABEL (UBAH FILE INI SAAT DEPLOY KE SEKOLAH BARU)
+// KONFIGURASI WHITE-LABEL (UBAH FILE INI SAAT DEPLOY KE SEKOLAH BARU)
 // =========================================================================
 window.APP_CONFIG = {
-    APP_NAME: "Absensi MasterQRCode",
-    APP_SUBTITLE: "Presensi QR Gerbang Sekolah",
-    DEFAULT_SCHOOL_NAME: "SMAN X Contoh",
+    APP_NAME: "Absensi SMPIT RESTU IBU",
+    APP_SUBTITLE: "Presensi QRCode SMPIT Restu Ibu",
+    DEFAULT_SCHOOL_NAME: "SMPIT RESTU IBU",
     THEME_COLOR: "#0d6efd",
     LOGO_URL: "https://cdn-icons-png.flaticon.com/512/3135/3135715.png",
     GAS_API_URL: "https://script.google.com/macros/s/AKfycbyZScGpYztN4CxtuuU7gu_F4_AqyKt9ta5wlyh_o494oZqIjjwHE9ZmHLWYj4BP9svC/exec",
